@@ -7,13 +7,13 @@ export const portfolioData = {
     subTitle: "GenAI Developer",
     location: "Pune, India",
     relocationStatus: "Open to Relocation",
-    headline: "Engineering Intelligent Systems & Enterprise-Scale Generative AI Solutions",
-    summary: `Senior AI Engineer with 4.5+ years of experience designing and delivering Generative AI applications, enterprise AI platforms, and intelligent automation solutions across healthcare and insurance. Currently automating Directors & Officers (D&O) insurance renewals for Zurich IPZ using LangChain-based AI agent workflows, Python APIs, custom AWS Guardrails, and RAG validation. Expert in Azure AI Services, OpenAI LLMs, LangChain, Python, FastAPI, Streamlit, React.js, AI Guardrails, and Retrieval-Augmented Generation (RAG). Highly accomplished in document intelligence solutions, AI governance frameworks, automated validation platforms, and reusable AI accelerators supporting enterprise adoption of Generative AI. Strong foundation in cloud technologies, data engineering, Snowflake migration, and large-scale healthcare data modernization initiatives.`,
+    headline: "Senior AI Engineer building Generative AI, Agentic AI and data platforms for enterprise",
+    summary: `Senior AI Engineer with 4.5+ years of experience delivering Generative AI, Agentic AI and data engineering solutions for healthcare and insurance clients. I build LangChain and LangGraph agent workflows, RAG pipelines and AI guardrails, backed by Python and FastAPI services, React.js interfaces, and enterprise ETL on Ab Initio, Teradata and Snowflake. Currently building AI-driven Directors & Officers (D&O) insurance renewal automation for Zurich IPZ. On the data side, I build and run Ab Initio ETL graphs (GDE, Co>Operating System, EME), tune Teradata SQL and UNIX batch scripts, and keep production jobs stable through monitoring in Control Center.`,
     stats: [
-      { label: "Years of Experience", value: "4+" },
+      { label: "Years of Experience", value: "4.5+" },
       { label: "AI Accelerators Built", value: "3+" },
       { label: "Client Demos Delivered", value: "20+" },
-      { label: "Domain Certifications", value: "7" }
+      { label: "Domain Certifications", value: "20" }
     ]
   },
   
@@ -90,45 +90,163 @@ export const portfolioData = {
   certifications: [
     {
       title: "Microsoft Certified: Azure AI Engineer Associate (AI-102)",
+      file: "/certificates/azure-ai-102.pdf",
+      thumb: "/certificates/thumbs/azure-ai-102.png",
       issuer: "NTT DATA",
       badge: "Azure AI",
       color: "azure"
     },
     {
       title: "Developing Generative AI Applications on AWS",
+      file: "/certificates/aws-genai-on-aws.jpg",
+      thumb: "/certificates/thumbs/aws-genai-on-aws.jpg",
       issuer: "AWS Partner",
       badge: "AWS GenAI",
       color: "aws"
     },
     {
       title: "GenAI Academy Green Belt Certified",
+      file: "/certificates/genai-academy-green-belt.pdf",
+      thumb: "/certificates/thumbs/genai-academy-green-belt.png",
       issuer: "NTT DATA",
       badge: "Green Belt",
       color: "green"
     },
     {
       title: "AWS Migration Essentials (Technical)",
+      file: "/certificates/aws-migration-essentials.jpg",
+      thumb: "/certificates/thumbs/aws-migration-essentials.jpg",
       issuer: "AWS Partner",
       badge: "AWS Migration",
       color: "aws"
     },
     {
       title: "Snowflake Fundamentals Certification",
+      file: "/certificates/snowflake-fundamentals.pdf",
+      thumb: "/certificates/thumbs/snowflake-fundamentals.png",
       issuer: "Snowflake",
       badge: "Snowflake",
       color: "snowflake"
     },
     {
-      title: "Building a Data Warehouse using Matillion",
-      issuer: "Matillion",
-      badge: "Matillion",
-      color: "matillion"
-    },
-    {
-      title: "Selenium Automation Framework Training",
+      title: "Selenium Python: Basic + Advanced + Framework",
+      file: "/certificates/selenium-python.pdf",
+      thumb: "/certificates/thumbs/selenium-python.png",
       issuer: "Udemy",
       badge: "Selenium",
       color: "selenium"
+    },
+    {
+      title: "Master Python Web Scraping & Automation using BS4 & Selenium",
+      file: "/certificates/python-bs4-selenium.pdf",
+      thumb: "/certificates/thumbs/python-bs4-selenium.png",
+      issuer: "Online Course",
+      badge: "Python Automation",
+      color: "selenium"
+    },
+    {
+      title: "Gen AI Level-1 Certification",
+      issuer: "NTT DATA",
+      badge: "GenAI L1",
+      color: "azure",
+      file: "/certificates/genai-level-1.pdf",
+      thumb: "/certificates/thumbs/genai-level-1.png"
+    },
+    {
+      title: "Gen AI Level-2 Certification",
+      issuer: "NTT DATA",
+      badge: "GenAI L2",
+      color: "azure",
+      file: "/certificates/genai-level-2.pdf",
+      thumb: "/certificates/thumbs/genai-level-2.png"
+    },
+    {
+      title: "GenAI Level-3 Certification",
+      issuer: "NTT DATA",
+      badge: "GenAI L3",
+      color: "azure",
+      file: "/certificates/genai-level-3.pdf",
+      thumb: "/certificates/thumbs/genai-level-3.png"
+    },
+    {
+      title: "Generative AI 101 Certification",
+      issuer: "NTT DATA",
+      badge: "GenAI 101",
+      color: "azure",
+      file: "/certificates/genai-101.pdf",
+      thumb: "/certificates/thumbs/genai-101.png"
+    },
+    {
+      title: "GenAI Academy: Yellow Belt Level 1",
+      issuer: "GenAI Academy",
+      badge: "Yellow Belt",
+      color: "green",
+      file: "/certificates/genai-academy-yellow-belt.pdf",
+      thumb: "/certificates/thumbs/genai-academy-yellow-belt.png"
+    },
+    {
+      title: "AWS AI Practitioner: Security, Compliance, and Governance for AI Solutions",
+      issuer: "Amazon Web Services",
+      badge: "AWS AI",
+      color: "aws",
+      file: "/certificates/aws-ai-practitioner.pdf",
+      thumb: "/certificates/thumbs/aws-ai-practitioner.png"
+    },
+    {
+      title: "Data Engineer - Microsoft SQL Server",
+      issuer: "NTT DATA",
+      badge: "Data Engineer",
+      color: "snowflake",
+      file: "/certificates/data-engineer-sql-server.pdf",
+      thumb: "/certificates/thumbs/data-engineer-sql-server.png"
+    },
+    {
+      title: "Mastering Python, Pandas, Numpy for Absolute Beginners",
+      issuer: "Udemy",
+      badge: "Python",
+      color: "selenium",
+      file: "/certificates/python-udemy.pdf",
+      thumb: "/certificates/thumbs/python-udemy.png"
+    },
+    {
+      title: "AI Risk Mitigation and Management Strategies",
+      issuer: "Online Course",
+      badge: "AI Risk",
+      color: "green",
+      file: "/certificates/ai-risk-mitigation.pdf",
+      thumb: "/certificates/thumbs/ai-risk-mitigation.png"
+    },
+    {
+      title: "Measuring and Assessing AI Risks",
+      issuer: "Online Course",
+      badge: "AI Risk",
+      color: "green",
+      file: "/certificates/measuring-ai-risks.pdf",
+      thumb: "/certificates/thumbs/measuring-ai-risks.png"
+    },
+    {
+      title: "AI Auditing: Data Fundamentals for Risk Assessment",
+      issuer: "Online Course",
+      badge: "AI Audit",
+      color: "green",
+      file: "/certificates/ai-auditing-data-fundamentals.pdf",
+      thumb: "/certificates/thumbs/ai-auditing-data-fundamentals.png"
+    },
+    {
+      title: "Learn Python Programming with ChatGPT",
+      issuer: "Udemy",
+      badge: "ChatGPT",
+      color: "selenium",
+      file: "/certificates/udemy-chatgpt.pdf",
+      thumb: "/certificates/thumbs/udemy-chatgpt.png"
+    },
+    {
+      title: "Introduction to Bash Scripting",
+      issuer: "Online Course",
+      badge: "Bash",
+      color: "snowflake",
+      file: "/certificates/bash-scripting.pdf",
+      thumb: "/certificates/thumbs/bash-scripting.png"
     }
   ],
 
@@ -140,20 +258,35 @@ export const portfolioData = {
       location: "Pune, India (Remote)",
       timeline: "May 2022 – Present",
       achievements: [
-        "Designed and delivered enterprise Generative AI applications leveraging Azure AI Services, OpenAI LLMs, Python, FastAPI, Streamlit, and React.js for internal accelerators and client-facing solutions.",
-        "Led multiple Generative AI proof-of-concept (POC) initiatives end-to-end — from solution architecture and rapid prototyping through development, testing, and enterprise validation for diverse business use cases.",
-        "Designed and delivered 20+ enterprise Generative AI demonstrations across banking (Wells Fargo, Citibank, Morgan Stanley, Truist), insurance (Zurich, MetLife, Hanover, Hiscox, SBI), and healthcare (Point32Health, Magellan) domains — covering Agentic AI, intelligent claims processing, RAG-based document intelligence, real-time compliance monitoring, and conversational AI solutions.",
-        "Designed and implemented an AI-powered Contract Intelligence solution using Azure AI Services and OpenAI models to extract structured business information from unstructured documents, reducing contract analysis time from hours to under 2 minutes per document with 95%+ extraction accuracy.",
-        "Developed a reusable AWS AI Guardrail framework with moderation APIs supporting text, image, JSON, and document inputs, enabling configurable AI governance and policy enforcement; containerized using Docker and Uvicorn for scalable, portable deployment.",
-        "Automated validation workflows for Retrieval-Augmented Generation (RAG) components using Selenium and Pytest, improving testing reliability and reducing manual validation effort by 60%.",
-        "Engineered and deployed a Common UI accelerator on Azure Web App, consolidating multiple POC backends (FastAPI + Flask/WSGI) and frontends into a single containerized runtime with Docker, Kubernetes, and automated CI/CD pipelines, enabling rapid client demonstrations through unified path-based routing.",
-        "Contributed to enterprise AI platforms supporting RAG workflows, document parsing services, reusable AI accelerators, and developer productivity initiatives.",
-        "Developed interactive React.js user interfaces integrated with backend APIs, enabling real-time AI interactions, insight visualization, and rapid solution prototyping.",
-        "Established reusable UI standards, component libraries, and implementation guidelines, improving development consistency and accelerating AI solution delivery across teams.",
-        "Collaborated with architects, developers, and business stakeholders to prototype, validate, and deliver scalable AI solutions aligned with business requirements.",
-        "Provided technical guidance and knowledge sharing across AI projects, supporting successful delivery of multiple GenAI accelerators and proof-of-concept solutions.",
-        "Supported large-scale healthcare data modernization for BCBS, providing end-to-end production support across 3,000+ ETL jobs using Ab Initio, Teradata, and Snowflake, while successfully remediating 1,400+ Ab Initio objects with 100% data integrity."
+        "Currently building AI agent workflows for Zurich IPZ, automating Directors & Officers (D&O) insurance renewals. Developing LangChain nodes, Python APIs and business validation logic that streamline the renewal process, reduce manual effort and improve operational efficiency. Integrating AI-powered backend workflows with React.js user interfaces, working closely with cross-functional teams to translate business requirements, resolve technical challenges and ensure seamless frontend-backend integration. The application is deployed on Microsoft Azure, with MongoDB as the application database.",
+        "Developed interactive React.js interfaces integrated with backend APIs for AI-powered solutions, enabling real-time interaction, output visualization and stakeholder-ready demonstrations. Collaborated with cross-functional teams to rapidly prototype and deliver scalable solution experiences.",
+        "Created Standard UI Guidelines with reusable components and documented UI functionality, and led design discussions to standardize implementation patterns across projects. Built the Common UI accelerator to centralize and showcase deployed AI solutions, with demo details stored in Azure SQL, demo documents in Azure Blob Storage and an LLM-powered chatbot, enabling rapid access to use cases and stronger client demonstrations.",
+        "Developed a custom AWS Guardrail component as a standalone, composable module for the TechHub AI developer platform. It provides moderation APIs for string, image, JSON and JSON file inputs and supports dynamic policy configuration updates for consistent policy control.",
+        "Designed and implemented automated testing for custom RAG components using Selenium and Pytest, improving validation reliability and reducing manual effort through repeatable, automated workflows.",
+        "Designed a GenAI solution using Azure AI Services and OpenAI LLMs to extract key information from contract documents, reducing analysis time from hours to under 2 minutes per document with 95%+ extraction accuracy. Built a Streamlit interface for document upload, insight visualization, result review, and editing and downloading of outputs in Excel format.",
+        "Designed and developed Ab Initio ETL graphs for data integration and warehouse loading in the Blue Cross Blue Shield EDW modernization initiative. Supported historical data migration from legacy CDW to EDW, including validation and reconciliation, and performed performance tuning on Ab Initio graphs, Teradata SQL and UNIX scripts for stable ETL execution."
       ]
+    }
+  ],
+
+  previousRoles: [
+    {
+      role: "Gen AI Engineer",
+      team: "Demo Team",
+      company: "NTT DATA",
+      summary: "Built interactive React.js interfaces for AI demos and the Common UI accelerator, and deployed the Demo Team's applications for stakeholder demonstrations."
+    },
+    {
+      role: "Gen AI Engineer",
+      team: "Nucleus – DIF Team",
+      company: "NTT DATA",
+      summary: "Built a custom AWS Guardrail component for the TechHub AI developer platform and automated RAG component testing with Selenium and Pytest."
+    },
+    {
+      role: "Ab Initio Developer",
+      team: "Blue Cross Blue Shield",
+      company: "NTT DATA",
+      summary: "Designed Ab Initio ETL graphs for the BCBS EDW modernization, supporting historical CDW-to-EDW migration and stable production ETL."
     }
   ],
 
@@ -162,7 +295,7 @@ export const portfolioData = {
       id: "zurich-ipz-do-renewal",
       title: "Zurich IPZ: D&O Insurance Renewal Automation",
       subtitle: "Agentic AI Workflows for Directors & Officers Insurance",
-      tech: ["LangChain", "LangGraph", "Python", "FastAPI", "React.js", "AWS Guardrails", "RAG"],
+      tech: ["LangChain", "LangGraph", "Python", "FastAPI", "React.js", "AWS Guardrails", "RAG", "MongoDB", "Microsoft Azure"],
       role: "Senior AI Engineer",
       problem: "The Directors & Officers (D&O) insurance renewal process is largely manual, spanning data gathering, validation, and business review stages. This slows every renewal and increases operational effort and the risk of inconsistencies.",
       solution: "Building AI agent workflows that automate the different stages of the D&O renewal lifecycle. LangChain-based workflows drive the orchestration, Python APIs handle backend business logic, validation logic enforces data and business rules, and React.js interfaces integrate with the AI-powered backend services.",
@@ -170,26 +303,33 @@ export const portfolioData = {
         "Developed and orchestrated LangChain nodes implementing AI agent workflows for the different stages of the renewal process.",
         "Built Python-based APIs to support business logic, AI workflow execution, and integration between application components.",
         "Implemented business and data validation logic to ensure accuracy, consistency, and reliability across renewal stages.",
-        "Implemented custom AWS Guardrails and RAG validation workflows, and integrated AI-powered backend services with React.js frontends."
+        "Implemented custom AWS Guardrails and RAG validation workflows, and integrated AI-powered backend services with React.js frontends.",
+        "Deployed the application on Microsoft Azure, with MongoDB as the application database and Azure used for deployment logs and monitoring."
       ],
       impact: "Streamlines the D&O insurance renewal process through AI-driven automation, reducing manual intervention and improving operational efficiency for business stakeholders.",
       linkText: "LangChain | AWS | React.js"
     },
     {
-      id: "contract-intelligence",
-      title: "Contract Intelligence Platform",
-      subtitle: "Enterprise Document AI Extraction",
-      tech: ["Azure AI Services", "OpenAI LLMs", "Streamlit", "Python"],
+      id: "common-ui-accelerator",
+      title: "Common UI Accelerator Platform",
+      subtitle: "Centralized Hub for Reusable Enterprise AI Solutions",
+      tech: ["FastAPI", "React.js", "Python", "Docker", "Kubernetes", "CI/CD", "OpenAI", "Microsoft Azure", "Azure SQL", "Azure Blob Storage"],
       role: "Senior AI Engineer",
-      problem: "Enterprise legal and procurement teams spent hundreds of hours manually reviewing lengthy contract agreements to extract key metadata, compliance terms, and business variables, leading to slow processing times and human errors.",
-      solution: "Engineered an end-to-end Generative AI document ingestion and intelligence pipeline. The solution leverages Azure Document Intelligence for advanced OCR layout extraction and OpenAI models to parse unstructured contract text into highly structured JSON data formats.",
+      problem: "The earlier architecture ran isolated POCs across multiple web apps, leading to infrastructure sprawl, high maintenance overhead, repeated CI/CD configurations, and operational fragmentation. Scaling registration of new POCs remained error-prone, requiring manual router edits across imports, API mounts, and frontend paths with shared runtime blast radius concerns.",
+      solution: "Engineered a unified FastAPI gateway that consolidates multiple POCs into a single Azure Web App. Backends are mounted via FastAPI or WSGI middleware, while frontends are served as static SPA routes. To onboard a new POC, developers add the POC folder into main, register it in app.py, update the built distributions (dist), and push to GitHub, where a CI/CD pipeline automatically builds and deploys the entire runtime as a single unit.",
       contributions: [
-        "Built document ingestion pipelines and prompt-engineered extraction workflows with structured JSON schemas.",
-        "Developed a responsive Streamlit-based web interface for document uploads, interactive field reviews, direct text editing, and PDF/Excel export.",
-        "Implemented secure, multi-stage LLM calling patterns to handle large multi-page contract variations."
+        "Centralized multi-POC runtime: Consolidated multiple independent POC backend apps and frontend dist builds into a single running FastAPI service (app.py).",
+        "Hybrid framework compatibility: Integrated Flask-based applications via WSGI middleware alongside native FastAPI endpoints under a unified runtime.",
+        "Standardized route conventions: Enforced consistent path-based routing patterns for UIs and APIs to ensure predictable access and namespace separation.",
+        "SPA-aware frontend hosting: Structured static directory mounts with SPA fallback routing to correctly serve client-side routed frontends across multiple POCs.",
+        "Automated CI/CD onboarding: Established a pipeline workflow where pushing POC updates (adding folders to main and updating dist assets) triggers a build for deployment to a single Azure Web App.",
+        "Containerized deployment baseline: Standardized runtime packaging using Docker and Kubernetes manifests for repeatable, scalable deployment.",
+        "Demo data management: demo details are stored in Azure SQL and demo documents in an Azure Blob Storage container. The app fetches them from there, and adding a new demo means uploading its details to Azure SQL.",
+        "Chatbot: an LLM-powered chatbot is integrated into the platform, using OpenAI models.",
+        "Deployed the Demo Team's applications on the accelerator, including AI Kosh, AI Bulk Invoice Validation and SQL Script Generators, for rapid client demos."
       ],
-      impact: "Automated the extraction of metadata across diverse vendor agreement formats, reducing average contract analysis time from hours to under 2 minutes per document, and achieved 95%+ accuracy in extracting critical legal fields.",
-      linkText: "Azure AI | OpenAI"
+      impact: "Reduced infrastructure complexity by consolidating isolated web apps into a single containerized runtime, lowering maintenance overhead and cloud costs. Accelerated stakeholder demos by enabling teams to deploy and navigate new POCs via unified path-based routing under one ingress host.",
+      linkText: "Azure"
     },
     {
       id: "ai-guardrail-framework",
@@ -228,40 +368,20 @@ export const portfolioData = {
       linkText: "Azure"
     },
     {
-      id: "common-ui-accelerator",
-      title: "Common UI Accelerator Platform",
-      subtitle: "Centralized Hub for Reusable Enterprise AI Solutions",
-      tech: ["FastAPI", "React.js", "Python", "Docker", "Kubernetes", "CI/CD"],
+      id: "contract-intelligence",
+      title: "Contract Intelligence Platform",
+      subtitle: "Enterprise Document AI Extraction",
+      tech: ["Azure AI Services", "OpenAI LLMs", "Streamlit", "Python"],
       role: "Senior AI Engineer",
-      problem: "The earlier architecture ran isolated POCs across multiple web apps, leading to infrastructure sprawl, high maintenance overhead, repeated CI/CD configurations, and operational fragmentation. Scaling registration of new POCs remained error-prone, requiring manual router edits across imports, API mounts, and frontend paths with shared runtime blast radius concerns.",
-      solution: "Engineered a unified FastAPI gateway that consolidates multiple POCs into a single Azure Web App. Backends are mounted via FastAPI or WSGI middleware, while frontends are served as static SPA routes. To onboard a new POC, developers add the POC folder into main, register it in app.py, update the built distributions (dist), and push to GitHub, where a CI/CD pipeline automatically builds and deploys the entire runtime as a single unit.",
+      problem: "Enterprise legal and procurement teams spent hundreds of hours manually reviewing lengthy contract agreements to extract key metadata, compliance terms, and business variables, leading to slow processing times and human errors.",
+      solution: "Engineered an end-to-end Generative AI document ingestion and intelligence pipeline. The solution leverages Azure Document Intelligence for advanced OCR layout extraction and OpenAI models to parse unstructured contract text into highly structured JSON data formats.",
       contributions: [
-        "Centralized multi-POC runtime: Consolidated multiple independent POC backend apps and frontend dist builds into a single running FastAPI service (app.py).",
-        "Hybrid framework compatibility: Integrated Flask-based applications via WSGI middleware alongside native FastAPI endpoints under a unified runtime.",
-        "Standardized route conventions: Enforced consistent path-based routing patterns for UIs and APIs to ensure predictable access and namespace separation.",
-        "SPA-aware frontend hosting: Structured static directory mounts with SPA fallback routing to correctly serve client-side routed frontends across multiple POCs.",
-        "Automated CI/CD onboarding: Established a pipeline workflow where pushing POC updates (adding folders to main and updating dist assets) triggers a build for deployment to a single Azure Web App.",
-        "Containerized deployment baseline: Standardized runtime packaging using Docker and Kubernetes manifests for repeatable, scalable deployment."
+        "Built document ingestion pipelines and prompt-engineered extraction workflows with structured JSON schemas.",
+        "Developed a responsive Streamlit-based web interface for document uploads, interactive field reviews, direct text editing, and PDF/Excel export.",
+        "Implemented secure, multi-stage LLM calling patterns to handle large multi-page contract variations."
       ],
-      impact: "Reduced infrastructure complexity by consolidating isolated web apps into a single containerized runtime, lowering maintenance overhead and cloud costs. Accelerated stakeholder demos by enabling teams to deploy and navigate new POCs via unified path-based routing under one ingress host.",
-      linkText: "Azure"
-    },
-    {
-      id: "bcbs-edw-modernization",
-      title: "BCBS EDW (Healthcare Data Modernization)",
-      subtitle: "Enterprise Warehouse Integration & Cloud Migration",
-      tech: ["Ab Initio", "Teradata", "Snowflake", "UNIX", "SQL", "Control Center"],
-      role: "Ab Initio Developer",
-      problem: "BCBSNC needed to integrate various historical source systems from their current CDW into a new Enterprise Data Warehouse (EDW) while enhancing enterprise integrated repositories and managing high maintenance costs of legacy data platforms.",
-      solution: "Developed and maintained complex ETL workflows using Ab Initio to build and run graphs, leveraged Snowflake and Teradata to view data and manually run SQL queries for testing and data validation, and utilized Control Center to monitor job status, manage incidents, and configure schedule run times.",
-      contributions: [
-        "Developed, maintained, and executed complex ETL workflows and graphs using Ab Initio GDE, Co>Operating System, and EME.",
-        "Manually queried, viewed, and validated high-volume datasets in Teradata and Snowflake using SQL queries for testing and data reconciliation.",
-        "Monitored batch job run status, handled incident resolution, and configured scheduled execution times using Control Center.",
-        "Remediated and modernized 1,400+ Ab Initio objects (graphs, plans, and psets) as part of enterprise legacy modernization initiatives."
-      ],
-      impact: "Delivered end-to-end production support for critical ETL workflows, ensuring uninterrupted data processing and system reliability across 3,000+ jobs, and successfully modernizing 1,400+ objects with 100% data integrity.",
-      linkText: "Ab Initio, Teradata, Snowflake & Control Center"
+      impact: "Automated the extraction of metadata across diverse vendor agreement formats, reducing average contract analysis time from hours to under 2 minutes per document, and achieved 95%+ accuracy in extracting critical legal fields.",
+      linkText: "Azure AI | OpenAI"
     },
     {
       id: "excel-data-cleanup-sandbox",
@@ -296,7 +416,25 @@ export const portfolioData = {
           }
         ]
       }
+    },
+    {
+      id: "bcbs-edw-modernization",
+      title: "BCBS EDW (Healthcare Data Modernization)",
+      subtitle: "Enterprise Warehouse Integration & Cloud Migration",
+      tech: ["Ab Initio", "Teradata", "Snowflake", "UNIX", "SQL", "Control Center"],
+      role: "Ab Initio Developer",
+      problem: "BCBSNC needed to integrate various historical source systems from their current CDW into a new Enterprise Data Warehouse (EDW) while enhancing enterprise integrated repositories and managing high maintenance costs of legacy data platforms.",
+      solution: "Developed and maintained complex ETL workflows using Ab Initio to build and run graphs, leveraged Snowflake and Teradata to view data and manually run SQL queries for testing and data validation, and utilized Control Center to monitor job status, manage incidents, and configure schedule run times.",
+      contributions: [
+        "Developed, maintained, and executed complex ETL workflows and graphs using Ab Initio GDE, Co>Operating System, and EME.",
+        "Manually queried, viewed, and validated high-volume datasets in Teradata and Snowflake using SQL queries for testing and data reconciliation.",
+        "Monitored batch job run status, handled incident resolution, and configured scheduled execution times using Control Center.",
+        "Remediated and modernized 1,400+ Ab Initio objects (graphs, plans, and psets) as part of enterprise legacy modernization initiatives."
+      ],
+      impact: "Delivered end-to-end production support for critical ETL workflows, ensuring uninterrupted data processing and system reliability across 3,000+ jobs, and successfully modernizing 1,400+ objects with 100% data integrity.",
+      linkText: "Ab Initio, Teradata, Snowflake & Control Center"
     }
+
   ],
 
   education: {

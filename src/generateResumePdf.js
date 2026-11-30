@@ -1,17 +1,84 @@
 import { jsPDF } from "jspdf";
 import { portfolioData } from "./portfolioData";
+import photoUrl from "./assets/amit-cutout.png";
+
+// Round profile image as in the site's hero: grayscale cut-out on a solid mustard disc.
+// Built once in the browser and cached as a PNG data URL, so the PDF can embed it.
+let photoCache;
+async function loadPhoto() {
+  if (photoCache !== undefined) return photoCache;
+  try {
+    const img = new Image();
+    img.src = photoUrl;
+    await img.decode();
+
+    const S = 600;
+    const h = S * 0.98;
+    const w = img.width * (h / img.height);
+    const x = (S - w) / 2;
+    const y = S - h;
+
+    // Photo layer, converted to grayscale (transparent pixels stay transparent)
+    const photo = document.createElement("canvas");
+    photo.width = S;
+    photo.height = S;
+    const pctx = photo.getContext("2d");
+    pctx.drawImage(img, x, y, w, h);
+    const data = pctx.getImageData(0, 0, S, S);
+    for (let i = 0; i < data.data.length; i += 4) {
+      const g = 0.299 * data.data[i] + 0.587 * data.data[i + 1] + 0.114 * data.data[i + 2];
+      const c = Math.min(255, Math.max(0, (g - 128) * 1.08 + 128));
+      data.data[i] = data.data[i + 1] = data.data[i + 2] = c;
+    }
+    pctx.putImageData(data, 0, 0);
+
+    // Fade the photo's lower edge (shoulders) into the glow, as on the home page
+    pctx.globalCompositeOperation = "destination-in";
+    const fade = pctx.createRadialGradient(S / 2, S * 0.42, S * 0.22, S / 2, S * 0.42, S * 0.5);
+    fade.addColorStop(0, "rgba(0,0,0,1)");
+    fade.addColorStop(0.75, "rgba(0,0,0,1)");
+    fade.addColorStop(1, "rgba(0,0,0,0)");
+    pctx.fillStyle = fade;
+    pctx.fillRect(0, 0, S, S);
+    pctx.globalCompositeOperation = "source-over";
+
+    // Final round image: mustard disc with the photo clipped inside it
+    const out = document.createElement("canvas");
+    out.width = S;
+    out.height = S;
+    const ctx = out.getContext("2d");
+    ctx.beginPath();
+    ctx.arc(S / 2, S / 2, S / 2, 0, Math.PI * 2);
+    ctx.closePath();
+    // Mustard glow: lighter at the centre, deeper at the edge
+    const glow = ctx.createRadialGradient(S / 2, S * 0.42, 0, S / 2, S / 2, S / 2);
+    glow.addColorStop(0, "#f4d37a");
+    glow.addColorStop(1, "#e6b43c");
+    ctx.fillStyle = glow;
+    ctx.fill();
+    ctx.save();
+    ctx.clip();
+    ctx.drawImage(photo, 0, 0);
+    ctx.restore();
+
+    photoCache = out.toDataURL("image/png");
+  } catch {
+    photoCache = null; // the resume still builds without the photo
+  }
+  return photoCache;
+}
 
 // ─── Design Tokens ───────────────────────────────────────────────────────────
 const C = {
-  accent:     [6, 182, 212],
-  accentDark: [14, 116, 144],
-  text:       [15, 23, 42],
-  textMid:    [71, 85, 105],
-  textLight:  [148, 163, 184],
+  accent:     [230, 180, 60],   // site mustard
+  accentDark: [150, 110, 20],
+  text:       [20, 18, 13],
+  textMid:    [85, 80, 70],
+  textLight:  [140, 133, 120],
   white:      [255, 255, 255],
-  bgHeader:   [7, 9, 14],
-  rule:       [226, 232, 240],
-  certBg:     [240, 253, 255],
+  bgHeader:   [15, 14, 11],
+  rule:       [228, 222, 208],
+  certBg:     [252, 248, 236],
 };
 
 const PAGE_W = 210;
@@ -76,7 +143,8 @@ function guard(doc, y, need = 14) {
  * 'download' → triggers browser save-as
  * 'view'     → opens a blob URL in a new tab
  */
-export async function generateResumePdf(action = "download") {
+export async function buildResumePdf() {
+  const photo = await loadPhoto();
   const doc = new jsPDF({ unit: "mm", format: "a4" });
 
   // Set PDF metadata — viewers use this as the tab/window title
@@ -84,7 +152,7 @@ export async function generateResumePdf(action = "download") {
     title:   "Amit_Mahajan_Resume",
     subject: "Senior AI Engineer Resume",
     author:  "Amit Mahajan",
-    keywords: "AI Engineer, GenAI, Azure, RAG, LLM",
+    keywords: "Senior AI Engineer, GenAI, Azure, RAG, LLM",
     creator: "Amit Mahajan Portfolio",
   });
 
@@ -98,6 +166,11 @@ export async function generateResumePdf(action = "download") {
 
   // ── HEADER ────────────────────────────────────────────────────────────────
   fillRect(doc, 0, 0, PAGE_W, 44, C.bgHeader);
+
+  // Profile photo, top right of the header
+  if (photo) {
+    doc.addImage(photo, "PNG", PAGE_W - M - 32, 6, 32, 32);
+  }
 
   // Name
   doc.setFont("helvetica", "bold");
@@ -352,6 +425,16 @@ export async function generateResumePdf(action = "download") {
     doc.setLineWidth(0.2);
     doc.line(M, PAGE_H - 8, PAGE_W - M, PAGE_H - 8);
   }
+
+  return doc;
+}
+
+/**
+ * Single source of truth for the resume: the UI preview and the downloaded
+ * file are both produced from buildResumePdf(), so they always match.
+ */
+export async function generateResumePdf(action = "download") {
+  const doc = await buildResumePdf();
 
   // ── OUTPUT ───────────────────────────────────────────────────────────────
   const fileName = "Amit_Mahajan_Resume.pdf";
