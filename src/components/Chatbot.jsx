@@ -159,7 +159,7 @@ function getRuleBasedResponse(message) {
     if (/proj/.test(msg)) return `Amit has **${projects.length} flagship projects** in his portfolio.`;
     if (/cert/.test(msg)) return `Amit holds **${certifications.length} certifications** across AI, cloud, and data.`;
     if (/client|demo/.test(msg)) return `Amit has delivered **20+ enterprise demos** across banking, insurance & healthcare.`;
-    if (/year|exp/.test(msg)) return `Amit has **4+ years** of experience, with 2+ years focused on Generative AI.`;
+    if (/year|exp/.test(msg)) return `Amit has **4.5+ years** of experience, with 2+ years focused on Generative AI.`;
   }
 
   // Specific tech
