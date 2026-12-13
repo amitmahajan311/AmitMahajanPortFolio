@@ -219,7 +219,7 @@ export async function buildResumePdf() {
 
   drawLinkRow([
     { text: "amitmahajan.in", url: contact.website },
-    { text: "linkedin.com/in/amit-mahajan-2574ab144", url: contact.linkedin },
+    { text: "linkedin.com/in/amit-mahajan-ai-engineer", url: contact.linkedin },
     { text: "github.com/amitmahajan311", url: contact.github }
   ], 38.5);
 
