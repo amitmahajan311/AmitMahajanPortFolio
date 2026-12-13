@@ -21,7 +21,7 @@ export const portfolioData = {
     email: "amitmahajan264889@gmail.com",
     phone: "+91-9919631352",
     website: "https://amitmahajan.in",
-    linkedin: "https://www.linkedin.com/in/amit-mahajan-2574ab144/",
+    linkedin: "https://www.linkedin.com/in/amit-mahajan-ai-engineer/",
     github: "https://github.com/amitmahajan311",
     resumeUrl: null, // Restore: add amit_resume.pdf to src/assets/ and re-import above
   },
